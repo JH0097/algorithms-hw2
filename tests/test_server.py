@@ -48,6 +48,15 @@ class HttpContract:
         self.assertIn("호너 해시 계산", table)
         self.assertIn("x=2&amp;y=3", table)
 
+    def test_unencodable_host_rejected_before_issuing_code(self):
+        url = "https://" + "a" * 64 + ".org/x"
+        self.assertIn("400", self.request("POST", "/shorten", url).splitlines()[0])
+        self.assertIn('href="/1"', self.request("POST", "/shorten", "https://example.org"))
+
+    def test_international_redirect(self):
+        self.request("POST", "/shorten", "https://예시.kr/한글")
+        self.assertIn("Location: https://xn--vv4b11d.kr/%ED%95%9C%EA%B8%80", self.request("GET", "/1"))
+
     def test_http_errors(self):
         self.assertIn("404", self.request("GET", "/unknown").splitlines()[0])
         self.assertIn("400", self.request("POST", "/shorten", "ftp://x.org").splitlines()[0])
