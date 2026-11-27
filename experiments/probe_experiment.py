@@ -68,8 +68,8 @@ def graph(rows, name, labels):
            '<rect width="100%" height="100%" fill="white"/>',
            '<g font-family="sans-serif" font-size="14" fill="#243744">']
     for tick in ticks:
-        svg.append(f'<path d="M{left} {y(tick)} H{right}" stroke="#d7e0df"/>')
-        svg.append(f'<text x="{left-10}" y="{y(tick)+4}" text-anchor="end">{tick}</text>')
+        svg.append(f'<path d="M{left} {y(tick):.2f} H{right}" stroke="#d7e0df"/>')
+        svg.append(f'<text x="{left-10}" y="{y(tick)+4:.2f}" text-anchor="end">{tick}</text>')
     for row in rows:
         svg.append(f'<text x="{x(row[0])}" y="{bottom+22}" text-anchor="middle">{row[0]:g}</text>')
     svg.extend(['<text x="400" y="370" text-anchor="middle">Load factor (n / M)</text>',
