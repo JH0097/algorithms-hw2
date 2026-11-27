@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#243744">
+<path d="M75 325.00 H765" stroke="#d7e0df"/>
+<text x="65" y="329.00" text-anchor="end">0</text>
+<path d="M75 266.00 H765" stroke="#d7e0df"/>
+<text x="65" y="270.00" text-anchor="end">1</text>
+<path d="M75 207.00 H765" stroke="#d7e0df"/>
+<text x="65" y="211.00" text-anchor="end">2</text>
+<path d="M75 148.00 H765" stroke="#d7e0df"/>
+<text x="65" y="152.00" text-anchor="end">3</text>
+<path d="M75 89.00 H765" stroke="#d7e0df"/>
+<text x="65" y="93.00" text-anchor="end">4</text>
+<path d="M75 30.00 H765" stroke="#d7e0df"/>
+<text x="65" y="34.00" text-anchor="end">5</text>
+<text x="118.125" y="347" text-anchor="middle">0.25</text>
+<text x="161.25" y="347" text-anchor="middle">0.5</text>
+<text x="247.5" y="347" text-anchor="middle">1</text>
+<text x="420.0" y="347" text-anchor="middle">2</text>
+<text x="592.5" y="347" text-anchor="middle">3</text>
+<text x="765.0" y="347" text-anchor="middle">4</text>
+<text x="400" y="370" text-anchor="middle">Load factor (n / M)</text>
+<text transform="translate(20 180) rotate(-90)" text-anchor="middle">Mean search cost</text>
+<polyline fill="none" stroke="#086b74" stroke-dasharray="6 4" stroke-width="2.4" points="118.12,258.63 161.25,251.25 247.50,236.50 420.00,207.00 592.50,177.50 765.00,148.00"/>
+<polyline fill="none" stroke="#086b74" stroke-width="1" points="118.12,258.26 161.25,250.53 247.50,235.95 420.00,206.71 592.50,177.60 765.00,147.94"/>
+<circle cx="118.12" cy="258.26" r="3.2" fill="#086b74"/>
+<circle cx="161.25" cy="250.53" r="3.2" fill="#086b74"/>
+<circle cx="247.50" cy="235.95" r="3.2" fill="#086b74"/>
+<circle cx="420.00" cy="206.71" r="3.2" fill="#086b74"/>
+<circle cx="592.50" cy="177.60" r="3.2" fill="#086b74"/>
+<circle cx="765.00" cy="147.94" r="3.2" fill="#086b74"/>
+<text x="75" y="398" fill="#086b74">Chain hit</text>
+<polyline fill="none" stroke="#bc431c" stroke-dasharray="6 4" stroke-width="2.4" points="118.12,310.25 161.25,295.51 247.50,266.00 420.00,207.00 592.50,148.00 765.00,89.00"/>
+<polyline fill="none" stroke="#bc431c" stroke-width="1" points="118.12,310.52 161.25,294.98 247.50,266.17 420.00,205.72 592.50,148.48 765.00,90.03"/>
+<circle cx="118.12" cy="310.52" r="3.2" fill="#bc431c"/>
+<circle cx="161.25" cy="294.98" r="3.2" fill="#bc431c"/>
+<circle cx="247.50" cy="266.17" r="3.2" fill="#bc431c"/>
+<circle cx="420.00" cy="205.72" r="3.2" fill="#bc431c"/>
+<circle cx="592.50" cy="148.48" r="3.2" fill="#bc431c"/>
+<circle cx="765.00" cy="90.03" r="3.2" fill="#bc431c"/>
+<text x="249" y="398" fill="#bc431c">Chain miss</text>
+<text x="75" y="426">Points = measured    |    Dashes = theory</text></g></svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#243744">
+<path d="M75 325.00 H765" stroke="#d7e0df"/>
+<text x="65" y="329.00" text-anchor="end">0</text>
+<path d="M75 280.69 H765" stroke="#d7e0df"/>
+<text x="65" y="284.69" text-anchor="end">1</text>
+<path d="M75 254.78 H765" stroke="#d7e0df"/>
+<text x="65" y="258.78" text-anchor="end">2</text>
+<path d="M75 210.47 H765" stroke="#d7e0df"/>
+<text x="65" y="214.47" text-anchor="end">5</text>
+<path d="M75 171.73 H765" stroke="#d7e0df"/>
+<text x="65" y="175.73" text-anchor="end">10</text>
+<path d="M75 130.39 H765" stroke="#d7e0df"/>
+<text x="65" y="134.39" text-anchor="end">20</text>
+<path d="M75 73.68 H765" stroke="#d7e0df"/>
+<text x="65" y="77.68" text-anchor="end">50</text>
+<path d="M75 30.00 H765" stroke="#d7e0df"/>
+<text x="65" y="34.00" text-anchor="end">100</text>
+<text x="151.66666666666669" y="347" text-anchor="middle">0.1</text>
+<text x="228.33333333333334" y="347" text-anchor="middle">0.2</text>
+<text x="305.0" y="347" text-anchor="middle">0.3</text>
+<text x="381.6666666666667" y="347" text-anchor="middle">0.4</text>
+<text x="458.3333333333333" y="347" text-anchor="middle">0.5</text>
+<text x="535.0" y="347" text-anchor="middle">0.6</text>
+<text x="611.6666666666666" y="347" text-anchor="middle">0.7</text>
+<text x="688.3333333333334" y="347" text-anchor="middle">0.8</text>
+<text x="765.0" y="347" text-anchor="middle">0.9</text>
+<text x="400" y="370" text-anchor="middle">Load factor (n / M)</text>
+<text transform="translate(20 180) rotate(-90)" text-anchor="middle">Mean search cost</text>
+<polyline fill="none" stroke="#086b74" stroke-dasharray="6 4" stroke-width="2.4" points="151.67,279.12 228.33,277.57 305.00,276.07 381.67,274.60 458.33,273.17 535.00,271.76 611.67,270.39 688.33,269.04 765.00,267.72"/>
+<polyline fill="none" stroke="#086b74" stroke-width="1" points="151.67,278.94 228.33,277.63 305.00,275.90 381.67,274.34 458.33,272.82 535.00,271.50 611.67,270.21 688.33,268.90 765.00,267.54"/>
+<circle cx="151.67" cy="278.94" r="3.2" fill="#086b74"/>
+<circle cx="228.33" cy="277.63" r="3.2" fill="#086b74"/>
+<circle cx="305.00" cy="275.90" r="3.2" fill="#086b74"/>
+<circle cx="381.67" cy="274.34" r="3.2" fill="#086b74"/>
+<circle cx="458.33" cy="272.82" r="3.2" fill="#086b74"/>
+<circle cx="535.00" cy="271.50" r="3.2" fill="#086b74"/>
+<circle cx="611.67" cy="270.21" r="3.2" fill="#086b74"/>
+<circle cx="688.33" cy="268.90" r="3.2" fill="#086b74"/>
+<circle cx="765.00" cy="267.54" r="3.2" fill="#086b74"/>
+<text x="75" y="398" fill="#086b74">Chain hit</text>
+<polyline fill="none" stroke="#bc431c" stroke-dasharray="6 4" stroke-width="2.4" points="151.67,318.91 228.33,313.34 305.00,308.23 381.67,303.49 458.33,299.09 535.00,294.96 611.67,291.08 688.33,287.43 765.00,283.97"/>
+<polyline fill="none" stroke="#bc431c" stroke-width="1" points="151.67,319.06 228.33,313.41 305.00,308.53 381.67,303.74 458.33,298.71 535.00,294.98 611.67,291.07 688.33,287.35 765.00,283.59"/>
+<circle cx="151.67" cy="319.06" r="3.2" fill="#bc431c"/>
+<circle cx="228.33" cy="313.41" r="3.2" fill="#bc431c"/>
+<circle cx="305.00" cy="308.53" r="3.2" fill="#bc431c"/>
+<circle cx="381.67" cy="303.74" r="3.2" fill="#bc431c"/>
+<circle cx="458.33" cy="298.71" r="3.2" fill="#bc431c"/>
+<circle cx="535.00" cy="294.98" r="3.2" fill="#bc431c"/>
+<circle cx="611.67" cy="291.07" r="3.2" fill="#bc431c"/>
+<circle cx="688.33" cy="287.35" r="3.2" fill="#bc431c"/>
+<circle cx="765.00" cy="283.59" r="3.2" fill="#bc431c"/>
+<text x="249" y="398" fill="#bc431c">Chain miss</text>
+<polyline fill="none" stroke="#57439b" stroke-dasharray="6 4" stroke-width="2.4" points="151.67,278.94 228.33,276.82 305.00,274.19 381.67,270.84 458.33,266.44 535.00,260.33 611.67,251.32 688.33,236.41 765.00,205.32"/>
+<polyline fill="none" stroke="#57439b" stroke-width="1" points="151.67,278.82 228.33,276.79 305.00,273.83 381.67,270.39 458.33,265.52 535.00,259.53 611.67,250.23 688.33,235.41 765.00,204.09"/>
+<circle cx="151.67" cy="278.82" r="3.2" fill="#57439b"/>
+<circle cx="228.33" cy="276.79" r="3.2" fill="#57439b"/>
+<circle cx="305.00" cy="273.83" r="3.2" fill="#57439b"/>
+<circle cx="381.67" cy="270.39" r="3.2" fill="#57439b"/>
+<circle cx="458.33" cy="265.52" r="3.2" fill="#57439b"/>
+<circle cx="535.00" cy="259.53" r="3.2" fill="#57439b"/>
+<circle cx="611.67" cy="250.23" r="3.2" fill="#57439b"/>
+<circle cx="688.33" cy="235.41" r="3.2" fill="#57439b"/>
+<circle cx="765.00" cy="204.09" r="3.2" fill="#57439b"/>
+<text x="423" y="398" fill="#57439b">Probe hit</text>
+<polyline fill="none" stroke="#3866a8" stroke-dasharray="6 4" stroke-width="2.4" points="151.67,277.05 228.33,272.28 305.00,265.91 381.67,257.19 458.33,244.94 535.00,227.10 611.67,200.12 688.33,156.37 765.00,72.96"/>
+<polyline fill="none" stroke="#3866a8" stroke-width="1" points="151.67,277.10 228.33,272.14 305.00,265.89 381.67,257.31 458.33,242.82 535.00,225.73 611.67,199.17 688.33,155.45 765.00,66.20"/>
+<circle cx="151.67" cy="277.10" r="3.2" fill="#3866a8"/>
+<circle cx="228.33" cy="272.14" r="3.2" fill="#3866a8"/>
+<circle cx="305.00" cy="265.89" r="3.2" fill="#3866a8"/>
+<circle cx="381.67" cy="257.31" r="3.2" fill="#3866a8"/>
+<circle cx="458.33" cy="242.82" r="3.2" fill="#3866a8"/>
+<circle cx="535.00" cy="225.73" r="3.2" fill="#3866a8"/>
+<circle cx="611.67" cy="199.17" r="3.2" fill="#3866a8"/>
+<circle cx="688.33" cy="155.45" r="3.2" fill="#3866a8"/>
+<circle cx="765.00" cy="66.20" r="3.2" fill="#3866a8"/>
+<text x="597" y="398" fill="#3866a8">Probe miss</text>
+<text x="75" y="426">Points = measured    |    Dashes = theory    |    Vertical scale = log(1 + cost)</text></g></svg>
