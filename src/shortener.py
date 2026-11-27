@@ -12,6 +12,8 @@ def check_url(url):
         parts = urlsplit(url)
         valid = (parts.scheme in ("http", "https") and parts.hostname
                  and parts.username is None and parts.port != 0)
+        if valid:
+            parts.hostname.encode("idna")
     except ValueError:
         valid = False
     if not valid:
